@@ -1,0 +1,35 @@
+{
+  "entities": {
+    "Classroom": {
+      "title": "Classroom State",
+      "description": "Stores the students, seats, and saved seat configurations for the classroom seat switcher.",
+      "type": "object",
+      "properties": {
+        "students": {
+          "type": "array",
+          "description": "List of active students in the classroom"
+        },
+        "seats": {
+          "type": "array",
+          "description": "List of all 20 seats including student assignments, exclusions, and locks"
+        },
+        "savedSeats": {
+          "type": "array",
+          "description": "Last snapshot of saved seats arrangement"
+        },
+        "lastSavedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO timestamp of the last save"
+        }
+      },
+      "required": ["students", "seats"]
+    }
+  },
+  "firestore": {
+    "classroom/{classroomId}": {
+      "schema": "Classroom",
+      "description": "Stores classroom configurations and state."
+    }
+  }
+}
