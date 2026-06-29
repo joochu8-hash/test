@@ -1,0 +1,6 @@
+{
+  "name": "자리 바꾸기 프로그램",
+  "description": "선생님이 교실 자리를 쉽고 편하게 무작위로 배정하고 빈자리를 수동으로 지정할 수 있는 프로그램",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
